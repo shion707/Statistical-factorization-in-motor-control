@@ -10,10 +10,11 @@ You need Python 3.9 or newer with four common packages:
 pip install numpy pandas scipy matplotlib
 ```
 
-Tested with Python 3.11, numpy 2.1, pandas 2.2, scipy 1.14 and matplotlib 3.9.
+Tested with Python 3.11, numpy 2.1, pandas 2.2, scipy 1.14 and matplotlib 3.9 on macOS 26.
+No other hardware is needed, and installing the packages takes under a minute.
 
 Run each script from this folder, for example `python Exp1_2.py`.  Each one finishes in
-about ten seconds or less.  The figure scripts open their figure in a window, and all but
+about ten seconds, the whole set in half a minute.  The figure scripts open their figure in a window, and all but
 `SE_simulation.py` print the numbers behind it; `stats.py` prints the tests.  To write the
 figures to PNG and PDF files as well, which you need on a machine with no display, set
 `SAVE_FIGURES = True` in `common.py`.
